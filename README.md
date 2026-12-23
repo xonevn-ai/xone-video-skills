@@ -2,15 +2,15 @@
 
 Bộ skill AI miễn phí để làm video và viết bài hướng dẫn, ưu tiên tiếng Việt. Do [XONE](https://xone.vn) tuyển chọn và duy trì, dùng được mà không cần tài khoản XONE. · [English](README.en.md)
 
-**28 skill đóng gói sẵn** từ 6 dự án mã nguồn mở và 2 skill của XONE, đều theo giấy phép MIT hoặc Apache 2.0. Thêm 8 dự án chỉ dẫn link, vì giấy phép, chi phí hoặc dung lượng. Danh sách và số đo: [catalog.json](catalog.json).
+**29 skill đóng gói sẵn** từ 6 dự án mã nguồn mở và 3 skill của XONE, đều theo giấy phép MIT hoặc Apache 2.0. Thêm 9 dự án chỉ dẫn link, vì giấy phép, chi phí hoặc dung lượng. Danh sách và số đo: [catalog.json](catalog.json).
 
 ## Cài vào Claude Code
 
 ```bash
 git clone https://github.com/xonevn-ai/xone-video-skills
 cd xone-video-skills
-bash scripts/cai-dat.sh                 # 12 skill nên dùng, vào ~/.claude/skills
-bash scripts/cai-dat.sh --tat-ca        # cả 28 skill
+bash scripts/cai-dat.sh                 # 13 skill nên dùng, vào ~/.claude/skills
+bash scripts/cai-dat.sh --tat-ca        # cả 29 skill
 bash scripts/cai-dat.sh yt-script       # chỉ skill bạn chọn
 ```
 
@@ -23,16 +23,18 @@ Dùng trên claude.ai: nén một thư mục trong `skills/` thành ZIP rồi t�
 | Bạn cần | Skill |
 |---|---|
 | Không biết bắt đầu từ đâu | `video-dieu-phoi` |
+| **Thả cả thư mục video quay sẵn, AI xem, đề xuất, ghép, xuất MP4 hoặc chuyển CapCut** | `dung-tu-thu-muc` |
 | Kịch bản, tiêu đề, thumbnail | `yt-script`, `yt-package` |
 | Cắt, phụ đề, âm lượng | `ffmpeg-skill` |
 | Đồ hoạ chuyển động | `hyperframes` |
 | Phim siêu thực, điện ảnh | `cinematic-video` |
 | Shorts từ video dài | `yt-shorts`, `shorts` |
 | Xem vì sao người xem bỏ đi | `yt-retention` |
+| Người soát độc lập trước khi đăng | agent `soat-video` |
 
 ## Cần biết trước
 
-- **Chưa chạy thử từng skill.** Bộ này được chọn sau khi đọc mã, giấy phép và bài thử nghiệm của bên khác.
+- **Đã chạy thử:** `dung-tu-thu-muc` trên cảnh thử có lời tiếng Việt, clip ngang và dọc, ảnh, nhạc, lời đọc. **Chưa chạy thử** các skill của bên thứ ba: chúng được chọn sau khi đọc mã, giấy phép và bài thử nghiệm của bên khác.
 - **`yt-script` chấm điểm câu mở đầu chỉ đúng với tiếng Anh.** Đừng dùng điểm đó cho tiếng Việt.
 - **`shorts` dùng Remotion:** miễn phí cho cá nhân và nhóm tối đa 3 người, công ty lớn hơn phải mua giấy phép.
 - **HyperFrames gửi số liệu sử dụng** theo mặc định ngoài châu Âu. Tắt: `npx hyperframes telemetry disable`.

@@ -2,15 +2,15 @@
 
 A free, curated set of AI agent skills for video production and tutorial writing, designed for Vietnamese first. Selected and maintained by [XONE](https://xone.vn); no XONE account is required. · [Tiếng Việt](README.md)
 
-**28 bundled skills** from six open-source projects plus two by XONE, all under the MIT or Apache 2.0 licence. A further eight projects are linked only, because of licence, cost or size. Measurements and pinned commits: [catalog.json](catalog.json).
+**29 bundled skills** from six open-source projects plus three by XONE, all under the MIT or Apache 2.0 licence. A further nine projects are linked only, because of licence, cost or size. Measurements and pinned commits: [catalog.json](catalog.json).
 
 ## Installation in Claude Code
 
 ```bash
 git clone https://github.com/xonevn-ai/xone-video-skills
 cd xone-video-skills
-bash scripts/cai-dat.sh                 # 12 recommended skills into ~/.claude/skills
-bash scripts/cai-dat.sh --tat-ca        # all 28 skills
+bash scripts/cai-dat.sh                 # 13 recommended skills into ~/.claude/skills
+bash scripts/cai-dat.sh --tat-ca        # all 29 skills
 bash scripts/cai-dat.sh yt-script       # selected skills only
 ```
 
@@ -18,7 +18,7 @@ The installer never overwrites an existing skill and downloads nothing. On claud
 
 ## Important notes
 
-- **The skills have not been executed individually.** Selection rests on source review, licences and third-party tests.
+- **`dung-tu-thu-muc` was tested** on sample footage with Vietnamese speech, mixed orientations, photos, music and voice-over: it turns a folder of raw clips into an MP4 or a CapCut package. **Third-party skills have not been executed.** Their selection rests on source review, licences and third-party tests.
 - **The hook score in `yt-script` is valid for English only.**
 - **`shorts` depends on Remotion,** which is free for individuals and organisations of up to three people. Larger companies need a licence.
 - **HyperFrames sends usage data by default outside Europe.** To disable it: `npx hyperframes telemetry disable`.

@@ -183,6 +183,17 @@
       "install": "npx skills add TubeLabHQ/youtube-research-skills",
       "note_vi": "Skill miễn phí, dữ liệu tốt nhất cần gói trả phí",
       "note_en": "Skills are free; best data needs a paid plan"
+    },
+    {
+      "repo": "renezander030/capcut-cli",
+      "stars": 1416,
+      "license": "MIT",
+      "tier": "B",
+      "vi": "Tạo và sửa dự án CapCut",
+      "en": "Create and edit CapCut projects",
+      "install": "npm install -g capcut-cli",
+      "note_vi": "Không chính thức; CapCut 10 trở lên được báo là từ chối",
+      "note_en": "Unofficial; CapCut 10+ is reported to reject its projects"
     }
   ]
 }

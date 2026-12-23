@@ -15,6 +15,8 @@ Goal, viewer, platform and ratio, length, footage they already have, deadline. O
 |---|---|---|
 | Idea, script, hook | `yt-script`, `yt-viral` | `youtube` |
 | Title and thumbnail | `yt-package` | `youtube` |
+| A folder of raw clips to a finished video or CapCut | `dung-tu-thu-muc` | |
+| Voice-over | the person's own voice, Vbee (Vietnamese) or ElevenLabs (multilingual); free plans are not for monetised video; then `loi_doc` in `dung-tu-thu-muc` | |
 | Cut real footage, captions, loudness, export | `ffmpeg-skill` | |
 | Long video to Shorts | `yt-shorts` (choose), then `ffmpeg-skill` (cut) | `shorts` (has Remotion licence limits) |
 | Motion graphics, explainer, titles | `hyperframes` | |

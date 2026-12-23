@@ -6,7 +6,7 @@
 set -euo pipefail
 goc="$(cd "$(dirname "$0")/.." && pwd)"
 dich="$HOME/.claude/skills"
-gon=(video-dieu-phoi cinematic-video ffmpeg-skill yt-script yt-package yt-shorts yt-retention hyperframes hyperframes-cli hyperframes-registry media-use copy-editing)
+gon=(video-dieu-phoi dung-tu-thu-muc cinematic-video ffmpeg-skill yt-script yt-package yt-shorts yt-retention hyperframes hyperframes-cli hyperframes-registry media-use copy-editing)
 chon=()
 while [ $# -gt 0 ]; do
   case "$1" in
@@ -25,4 +25,12 @@ for t in "${chon[@]}"; do
   elif [ -e "$dich/$t" ]; then echo "BỎ QUA    $t (đã có)"
   else cp -R "$goc/skills/$t" "$dich/$t"; echo "ĐÃ CÀI    $t"; fi
 done
+# agent soát video đi cùng, đặt cạnh thư mục skills
+if [ "$(basename "$dich")" = skills ]; then
+  mkdir -p "$(dirname "$dich")/agents"
+  for f in "$goc"/agents/*.md; do
+    d="$(dirname "$dich")/agents/$(basename "$f")"
+    if [ -e "$d" ]; then echo "BỎ QUA    agent $(basename "$f" .md) (đã có)"; else cp "$f" "$d"; echo "ĐÃ CÀI    agent $(basename "$f" .md)"; fi
+  done
+fi
 exit $loi
