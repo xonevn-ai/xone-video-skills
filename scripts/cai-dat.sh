@@ -6,7 +6,7 @@
 set -euo pipefail
 goc="$(cd "$(dirname "$0")/.." && pwd)"
 dich="$HOME/.claude/skills"
-gon=(video-dieu-phoi chon-de-tai dung-tu-thu-muc cinematic-video ffmpeg-skill yt-script yt-package yt-shorts yt-retention hyperframes hyperframes-cli hyperframes-registry media-use copy-editing)
+gon=(video-dieu-phoi chon-de-tai phan-tich-video dung-tu-thu-muc cinematic-video ffmpeg-skill yt-script yt-package yt-shorts yt-retention hyperframes hyperframes-cli hyperframes-registry media-use copy-editing)
 chon=()
 while [ $# -gt 0 ]; do
   case "$1" in

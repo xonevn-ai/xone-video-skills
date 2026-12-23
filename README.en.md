@@ -2,15 +2,15 @@
 
 A free, curated set of AI agent skills for video production and tutorial writing, designed for Vietnamese first. Selected and maintained by [XONE](https://xone.vn); no XONE account is required. · [Tiếng Việt](README.md)
 
-**30 bundled skills** from six open-source projects plus four by XONE, all under the MIT or Apache 2.0 licence. A further nine projects are linked only, because of licence, cost or size. Measurements and pinned commits: [catalog.json](catalog.json).
+**31 bundled skills** from six open-source projects plus five by XONE, all under the MIT or Apache 2.0 licence. A further nine projects are linked only, because of licence, cost or size. Measurements and pinned commits: [catalog.json](catalog.json).
 
 ## Installation in Claude Code
 
 ```bash
 git clone https://github.com/xonevn-ai/xone-video-skills
 cd xone-video-skills
-bash scripts/cai-dat.sh                 # 14 recommended skills into ~/.claude/skills
-bash scripts/cai-dat.sh --tat-ca        # all 30 skills
+bash scripts/cai-dat.sh                 # 15 recommended skills into ~/.claude/skills
+bash scripts/cai-dat.sh --tat-ca        # all 31 skills
 bash scripts/cai-dat.sh yt-script       # selected skills only
 ```
 
@@ -25,6 +25,7 @@ The installer never overwrites an existing skill and downloads nothing. On claud
 
 ## Documentation
 
+- **[Break down a video, then make your own](docs/en/video-breakdown.md)**
 - **[Choosing a topic: a worked example](docs/en/topic-research.md)**
 - **[From a folder of raw clips to a finished video](docs/en/folder-to-video.md)**
 - [Creator guide](docs/en/creator-guide.md)

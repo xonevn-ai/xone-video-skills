@@ -14,6 +14,7 @@ Goal, viewer, platform and ratio, length, footage they already have, deadline. O
 | Step | Skill | Fallback |
 |---|---|---|
 | Topic, trends, free footage | `chon-de-tai` | `yt-viral` |
+| Break down a reference video, remake it as an original | `phan-tich-video` | `cinematic-video` |
 | Script, hook | `yt-script`, `yt-viral` | `youtube` |
 | Title and thumbnail | `yt-package` | `youtube` |
 | A folder of raw clips to a finished video or CapCut | `dung-tu-thu-muc` | |

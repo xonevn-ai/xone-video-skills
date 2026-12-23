@@ -36,6 +36,7 @@ Cảnh thử là video ngắn 4 đến 10 giây, giọng tiếng Việt tổng h
 | Phần | Kết quả |
 |---|---|
 | `dung-tu-thu-muc`: quét đến render | Chạy trọn, hai kiểu dựng (dọc có lời gốc, ngang có lời đọc riêng), âm lượng −14,3 LUFS, tệp gốc không đổi |
+| `phan-tich-video`: `mo.py` | Khớp 11/11 cảnh ở phim đã biết điểm cắt. Hai phim rất tối: bắt đúng mọi điểm cắt trừ một chỗ nối hai cảnh gần giống nhau ở mỗi phim |
 | Chép lời, 5 câu | `large-v3-turbo` đúng hết chữ; `small` và `medium` sai vài từ |
 | Gói CapCut | `capcut-cli` 0.39.2 dựng thành dự án 4 rãnh, 0 lỗi. **Chưa mở trong ứng dụng CapCut** |
 | `ffmpeg-skill`: phụ đề, bỏ khoảng lặng, âm lượng | Chạy đúng, dấu tiếng Việt đủ |
