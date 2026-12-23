@@ -13,7 +13,8 @@ Goal, viewer, platform and ratio, length, footage they already have, deadline. O
 ## 2. Pick one skill per step
 | Step | Skill | Fallback |
 |---|---|---|
-| Idea, script, hook | `yt-script`, `yt-viral` | `youtube` |
+| Topic, trends, free footage | `chon-de-tai` | `yt-viral` |
+| Script, hook | `yt-script`, `yt-viral` | `youtube` |
 | Title and thumbnail | `yt-package` | `youtube` |
 | A folder of raw clips to a finished video or CapCut | `dung-tu-thu-muc` | |
 | Voice-over | the person's own voice, Vbee (Vietnamese) or ElevenLabs (multilingual); free plans are not for monetised video; then `loi_doc` in `dung-tu-thu-muc` | |

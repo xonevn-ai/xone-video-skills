@@ -2,15 +2,15 @@
 
 Bộ skill AI miễn phí để làm video và viết bài hướng dẫn, ưu tiên tiếng Việt. Do [XONE](https://xone.vn) tuyển chọn và duy trì, dùng được mà không cần tài khoản XONE. · [English](README.en.md)
 
-**29 skill đóng gói sẵn** từ 6 dự án mã nguồn mở và 3 skill của XONE, đều theo giấy phép MIT hoặc Apache 2.0. Thêm 9 dự án chỉ dẫn link, vì giấy phép, chi phí hoặc dung lượng. Danh sách và số đo: [catalog.json](catalog.json).
+**30 skill đóng gói sẵn** từ 6 dự án mã nguồn mở và 4 skill của XONE, đều theo giấy phép MIT hoặc Apache 2.0. Thêm 9 dự án chỉ dẫn link, vì giấy phép, chi phí hoặc dung lượng. Danh sách và số đo: [catalog.json](catalog.json).
 
 ## Cài vào Claude Code
 
 ```bash
 git clone https://github.com/xonevn-ai/xone-video-skills
 cd xone-video-skills
-bash scripts/cai-dat.sh                 # 13 skill nên dùng, vào ~/.claude/skills
-bash scripts/cai-dat.sh --tat-ca        # cả 29 skill
+bash scripts/cai-dat.sh                 # 14 skill nên dùng, vào ~/.claude/skills
+bash scripts/cai-dat.sh --tat-ca        # cả 30 skill
 bash scripts/cai-dat.sh yt-script       # chỉ skill bạn chọn
 ```
 
@@ -23,6 +23,7 @@ Dùng trên claude.ai: nén một thư mục trong `skills/` thành ZIP rồi t�
 | Bạn cần | Skill |
 |---|---|
 | Không biết bắt đầu từ đâu | `video-dieu-phoi` |
+| Chọn đề tài theo bằng chứng, xem xu hướng, tìm cảnh quay miễn phí | `chon-de-tai` |
 | **Thả cả thư mục video quay sẵn, AI xem, đề xuất, ghép, xuất MP4 hoặc chuyển CapCut** | `dung-tu-thu-muc` |
 | Kịch bản, tiêu đề, thumbnail | `yt-script`, `yt-package` |
 | Cắt, phụ đề, âm lượng | `ffmpeg-skill` |
@@ -42,6 +43,7 @@ Dùng trên claude.ai: nén một thư mục trong `skills/` thành ZIP rồi t�
 ## Tài liệu
 
 - **[Từ thư mục video quay sẵn đến video hoàn chỉnh](docs/vi/dung-video-tu-thu-muc.md)** · [English](docs/en/folder-to-video.md)
+- **[Chọn đề tài: ví dụ thật từ đầu đến cuối](docs/vi/chon-de-tai.md)** · [English](docs/en/topic-research.md)
 - [Hướng dẫn cho YouTuber và nhà sáng tạo](docs/vi/huong-dan-creator.md) · [English](docs/en/creator-guide.md)
 - [Chọn giọng đọc: Vbee, ElevenLabs hay giọng thật](docs/vi/giong-doc.md) · [English](docs/en/voiceover.md)
 - [Nguồn tham khảo và những gì đã kiểm](docs/nguon-tham-khao.md)

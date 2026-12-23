@@ -3,7 +3,7 @@
 import json, pathlib, re, sys
 goc = pathlib.Path(__file__).resolve().parent.parent
 cat = json.loads((goc / "catalog.json").read_text(encoding="utf-8"))
-cua_xone = {"cinematic-video", "video-dieu-phoi", "dung-tu-thu-muc"}
+cua_xone = {"cinematic-video", "video-dieu-phoi", "dung-tu-thu-muc", "chon-de-tai"}
 khai = {s for r in cat["bundled"] for s in r["skills"]} | cua_xone
 co = {p.name for p in (goc / "skills").iterdir() if p.is_dir()}
 loi = [f"catalog có, thư mục thiếu: {s}" for s in sorted(khai - co)] + [f"thư mục có, catalog thiếu: {s}" for s in sorted(co - khai)]
