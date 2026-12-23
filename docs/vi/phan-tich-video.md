@@ -12,4 +12,10 @@ Skill: `phan-tich-video`. Dùng khi bạn thấy một video chạm cảm xúc v
 
 Chỉ đo tệp: `python3 skills/phan-tich-video/scripts/mo.py video.mp4` (cần FFmpeg, `pip install numpy pillow`).
 
+Đo diễn xuất và so bản của bạn với video mẫu: `python3 skills/phan-tich-video/scripts/cu-dong.py ban-cua-ban.mp4 video-mau.mp4` (cần thêm `pip install opencv-python-headless`). Công cụ trừ chuyển động máy quay, rồi chỉ ra cảnh nào người và vật gần như đứng yên.
+
+**Thử tắt tiếng trước khi đăng.** Người lạ xem không có tiếng phải trả lời được: họ là ai, điều gì gắn họ với nhau, cử chỉ nào quay lại, thời gian trôi thế nào, câu cuối trả lời điều gì. Phải nhờ lời dẫn mới hiểu thì sửa hình trước.
+
+**Muốn mổ xẻ từng cảnh:** cài thêm [rea-video](https://github.com/JuneYaooo/rea-video) (Apache-2.0) trong môi trường riêng. Nhãn của nó là phỏng đoán từ hình ảnh, cần người hoặc AI xem lại.
+
 **Giới hạn:** AI không nghe được nhạc. Công cụ có thể sót cảnh chuyển mờ chồng. Đừng dùng lại khung hình, nhạc, lời hay gương mặt trong video gốc.
