@@ -7,6 +7,8 @@ A free, curated set of AI agent skills for video production and tutorial writing
 ## Installation in Claude Code
 
 ```bash
+git clone https://github.com/xonevn-ai/xone-video-skills
+cd xone-video-skills
 bash scripts/cai-dat.sh                 # 12 recommended skills into ~/.claude/skills
 bash scripts/cai-dat.sh --tat-ca        # all 28 skills
 bash scripts/cai-dat.sh yt-script       # selected skills only

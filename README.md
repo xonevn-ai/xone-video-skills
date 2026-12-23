@@ -7,6 +7,8 @@ Bộ skill AI miễn phí để làm video và viết bài hướng dẫn, ưu t
 ## Cài vào Claude Code
 
 ```bash
+git clone https://github.com/xonevn-ai/xone-video-skills
+cd xone-video-skills
 bash scripts/cai-dat.sh                 # 12 skill nên dùng, vào ~/.claude/skills
 bash scripts/cai-dat.sh --tat-ca        # cả 28 skill
 bash scripts/cai-dat.sh yt-script       # chỉ skill bạn chọn
