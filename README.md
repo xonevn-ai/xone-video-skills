@@ -40,6 +40,7 @@ Dùng trên claude.ai: nén một thư mục trong `skills/` thành ZIP rồi t�
 ## Tài liệu
 
 - [Hướng dẫn cho YouTuber và nhà sáng tạo](docs/vi/huong-dan-creator.md) · [English](docs/en/creator-guide.md)
+- [Chọn giọng đọc: Vbee, ElevenLabs hay giọng thật](docs/vi/giong-doc.md) · [English](docs/en/voiceover.md)
 - [Ghi công và giấy phép](THIRD_PARTY_NOTICES.md)
 
 ## Kết nối XONE (tuỳ chọn)

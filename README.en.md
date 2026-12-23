@@ -26,6 +26,7 @@ The installer never overwrites an existing skill and downloads nothing. On claud
 ## Documentation
 
 - [Creator guide](docs/en/creator-guide.md)
+- [Choosing an AI voice](docs/en/voiceover.md)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Connecting XONE (optional)
