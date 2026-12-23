@@ -1,0 +1,188 @@
+{
+  "as_of": "2026-12-23",
+  "note": "Số sao đo bằng GitHub API. Nhóm A/B/C là nhận định của người biên soạn sau khi đọc mã, chưa chạy thử.",
+  "bundled": [
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "commit": "6e452fe4f3f1d15787a02c061e4a7736bf1fa2b6",
+      "stars": 18533,
+      "license": "MIT",
+      "tier": "A",
+      "skills": [
+        "ffmpeg-skill"
+      ],
+      "vi": "Cắt, phụ đề, đổi khung, âm lượng, xuất file",
+      "en": "Cut, caption, reframe, loudness, export"
+    },
+    {
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "stars": 11054,
+      "license": "MIT",
+      "tier": "A",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-edit",
+        "yt-shorts",
+        "yt-retention",
+        "yt-viral",
+        "yt-seo",
+        "yt-chapters",
+        "yt-comment",
+        "yt-plan",
+        "yt-audit"
+      ],
+      "vi": "Kịch bản, tiêu đề, thumbnail, Shorts, giữ chân",
+      "en": "Script, title, thumbnail, Shorts, retention"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "commit": "2d96e28ff3a39d8369ae182e387bc4883cb0f5d5",
+      "stars": 112256,
+      "license": "Apache-2.0",
+      "tier": "A",
+      "skills": [
+        "hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "media-use",
+        "style-sampling",
+        "reverse-any-video",
+        "slideshow",
+        "remotion-to-hyperframes"
+      ],
+      "vi": "Đồ hoạ chuyển động và dựng video từ HTML",
+      "en": "Motion graphics and video from HTML"
+    },
+    {
+      "repo": "AgriciDaniel/claude-youtube",
+      "commit": "6b4b9d94c3b2c0f07058610a7d241fb2cea53c1e",
+      "stars": 1128,
+      "license": "MIT",
+      "tier": "B",
+      "skills": [
+        "youtube"
+      ],
+      "vi": "Kiểm tra kênh, SEO, chiến lược",
+      "en": "Channel audit, SEO, strategy"
+    },
+    {
+      "repo": "AgriciDaniel/claude-shorts",
+      "commit": "a369fad9d84287edbb8fa3ab515f268e770f683b",
+      "stars": 947,
+      "license": "MIT",
+      "tier": "B",
+      "skills": [
+        "shorts"
+      ],
+      "vi": "Video dài thành Shorts",
+      "en": "Long video to Shorts"
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "stars": 67867,
+      "license": "MIT",
+      "tier": "B",
+      "skills": [
+        "video",
+        "copywriting",
+        "copy-editing",
+        "content-strategy"
+      ],
+      "vi": "Viết, biên tập, kế hoạch nội dung",
+      "en": "Writing, editing, content planning"
+    }
+  ],
+  "link_only": [
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "stars": 28474,
+      "license": "Apache-2.0",
+      "tier": "A",
+      "vi": "Quảng cáo sản phẩm điện ảnh",
+      "en": "Cinematic product promos",
+      "install": "npx skills add Vincentwei1021/video-shotcraft",
+      "note_vi": "Dùng Remotion: công ty trên 3 người cần giấy phép",
+      "note_en": "Uses Remotion: companies above 3 people need a licence"
+    },
+    {
+      "repo": "Leonxlnx/earshot",
+      "stars": 7670,
+      "license": "MIT",
+      "tier": "A",
+      "vi": "Hiệu ứng âm thanh",
+      "en": "Sound effects",
+      "install": "https://github.com/Leonxlnx/earshot",
+      "note_vi": "Cài từ GitHub; tên trên PyPI là dự án khác",
+      "note_en": "Install from GitHub; the PyPI name is another project"
+    },
+    {
+      "repo": "JuneYaooo/rea-video",
+      "stars": 21129,
+      "license": "Apache-2.0",
+      "tier": "B",
+      "vi": "Phân tích video mẫu từng cảnh",
+      "en": "Shot-by-shot breakdown",
+      "install": "https://github.com/JuneYaooo/rea-video",
+      "note_vi": "Có README tiếng Việt; phân tích hình cần khoá API",
+      "note_en": "Has a Vietnamese README; visual analysis needs an API key"
+    },
+    {
+      "repo": "browser-use/video-use",
+      "stars": 32662,
+      "license": "MIT",
+      "tier": "B",
+      "vi": "Dựng cảnh quay thô",
+      "en": "Edit raw footage",
+      "install": "https://github.com/browser-use/video-use",
+      "note_vi": "Cần khoá ElevenLabs",
+      "note_en": "Needs an ElevenLabs key"
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "stars": 10059,
+      "license": "NONE",
+      "tier": "C",
+      "vi": "Video bằng React",
+      "en": "React video",
+      "install": "npx skills add remotion-dev/skills",
+      "note_vi": "Không có tệp giấy phép: không chép lại",
+      "note_en": "No licence file: not redistributed"
+    },
+    {
+      "repo": "Vincentwei1021/video-talkcraft",
+      "stars": 2936,
+      "license": "PolyForm-NC",
+      "tier": "C",
+      "vi": "Video thuyết minh",
+      "en": "Voiceover explainers",
+      "install": "https://github.com/Vincentwei1021/video-talkcraft",
+      "note_vi": "Cấm dùng thương mại nếu chưa xin phép",
+      "note_en": "No commercial use without permission"
+    },
+    {
+      "repo": "nateherkai/herk-edit-kit",
+      "stars": 3746,
+      "license": "MIT + others",
+      "tier": "C",
+      "vi": "Bộ dựng Reels",
+      "en": "Reels editing kit",
+      "install": "https://github.com/nateherkai/herk-edit-kit",
+      "note_vi": "Có thành phần kèm quyền riêng",
+      "note_en": "Bundles parts under separate terms"
+    },
+    {
+      "repo": "TubeLabHQ/youtube-research-skills",
+      "stars": 1726,
+      "license": "MIT",
+      "tier": "C",
+      "vi": "Nghiên cứu ngách YouTube",
+      "en": "YouTube niche research",
+      "install": "npx skills add TubeLabHQ/youtube-research-skills",
+      "note_vi": "Skill miễn phí, dữ liệu tốt nhất cần gói trả phí",
+      "note_en": "Skills are free; best data needs a paid plan"
+    }
+  ]
+}

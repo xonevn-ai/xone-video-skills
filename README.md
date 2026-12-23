@@ -1,0 +1,57 @@
+# XONE Video Skills
+
+Bộ skill AI miễn phí để làm video và viết bài hướng dẫn, ưu tiên tiếng Việt. Do [XONE](https://xone.vn) tuyển chọn và duy trì, dùng được mà không cần tài khoản XONE. · [English](README.en.md)
+
+**28 skill đóng gói sẵn** từ 6 dự án mã nguồn mở và 2 skill của XONE, đều theo giấy phép MIT hoặc Apache 2.0. Thêm 8 dự án chỉ dẫn link, vì giấy phép, chi phí hoặc dung lượng. Danh sách và số đo: [catalog.json](catalog.json).
+
+## Cài vào Claude Code
+
+```bash
+bash scripts/cai-dat.sh                 # 12 skill nên dùng, vào ~/.claude/skills
+bash scripts/cai-dat.sh --tat-ca        # cả 28 skill
+bash scripts/cai-dat.sh yt-script       # chỉ skill bạn chọn
+```
+
+Script không ghi đè skill đã có và không tải gì từ mạng. Mở phiên mới rồi nhắn: *"Lên kế hoạch một video YouTube 5 phút về …"*.
+
+Dùng trên claude.ai: nén một thư mục trong `skills/` thành ZIP rồi tải lên phần Skills ([hướng dẫn chính thức](https://support.claude.com/en/articles/12512180)). Các skill cần FFmpeg hoặc dựng hình chạy tốt nhất trong Claude Code trên máy tính.
+
+## Chọn nhanh
+
+| Bạn cần | Skill |
+|---|---|
+| Không biết bắt đầu từ đâu | `video-dieu-phoi` |
+| Kịch bản, tiêu đề, thumbnail | `yt-script`, `yt-package` |
+| Cắt, phụ đề, âm lượng | `ffmpeg-skill` |
+| Đồ hoạ chuyển động | `hyperframes` |
+| Phim siêu thực, điện ảnh | `cinematic-video` |
+| Shorts từ video dài | `yt-shorts`, `shorts` |
+| Xem vì sao người xem bỏ đi | `yt-retention` |
+
+## Cần biết trước
+
+- **Chưa chạy thử từng skill.** Bộ này được chọn sau khi đọc mã, giấy phép và bài thử nghiệm của bên khác.
+- **`yt-script` chấm điểm câu mở đầu chỉ đúng với tiếng Anh.** Đừng dùng điểm đó cho tiếng Việt.
+- **`shorts` dùng Remotion:** miễn phí cho cá nhân và nhóm tối đa 3 người, công ty lớn hơn phải mua giấy phép.
+- **HyperFrames gửi số liệu sử dụng** theo mặc định ngoài châu Âu. Tắt: `npx hyperframes telemetry disable`.
+
+## Tài liệu
+
+- [Hướng dẫn cho YouTuber và nhà sáng tạo](docs/vi/huong-dan-creator.md) · [English](docs/en/creator-guide.md)
+- [Ghi công và giấy phép](THIRD_PARTY_NOTICES.md)
+
+## Kết nối XONE (tuỳ chọn)
+
+[XONE](https://xone.vn) là nền tảng âm nhạc Việt Nam có công cụ tạo ảnh, video và kho nhạc. Trợ lý AI có thể dùng các công cụ đó qua MCP. Cách kết nối, điều kiện tài khoản và chi phí: [xone.vn/huong-dan/api](https://xone.vn/huong-dan/api). Tạo ảnh và video qua XONE tốn tín chỉ. Các skill ở đây không tự gọi XONE khi bạn chưa kết nối.
+
+## Giấy phép
+
+Phần do XONE viết: [MIT](LICENSE), không bao gồm tên và logo XONE. Mỗi skill của bên thứ ba giữ giấy phép riêng trong thư mục của nó. XONE không liên kết với các tác giả đó.
+
+## Góp ý
+
+Mở Issue nếu skill lỗi, nguồn đổi giấy phép, hoặc bạn có skill hay muốn đề xuất.
+
+## Cập nhật
+
+Mỗi nguồn ghi kèm mã commit trong `catalog.json`. Khi nâng bản: đọc thay đổi, chép lại thư mục, sửa commit, chạy `python3 scripts/kiem-tra.py`.

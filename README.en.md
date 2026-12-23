@@ -1,0 +1,35 @@
+# XONE Video Skills
+
+A free, curated set of AI agent skills for video production and tutorial writing, designed for Vietnamese first. Selected and maintained by [XONE](https://xone.vn); no XONE account is required. · [Tiếng Việt](README.md)
+
+**28 bundled skills** from six open-source projects plus two by XONE, all under the MIT or Apache 2.0 licence. A further eight projects are linked only, because of licence, cost or size. Measurements and pinned commits: [catalog.json](catalog.json).
+
+## Installation in Claude Code
+
+```bash
+bash scripts/cai-dat.sh                 # 12 recommended skills into ~/.claude/skills
+bash scripts/cai-dat.sh --tat-ca        # all 28 skills
+bash scripts/cai-dat.sh yt-script       # selected skills only
+```
+
+The installer never overwrites an existing skill and downloads nothing. On claude.ai, compress one folder from `skills/` as a ZIP and upload it under Skills ([official guide](https://support.claude.com/en/articles/12512180)).
+
+## Important notes
+
+- **The skills have not been executed individually.** Selection rests on source review, licences and third-party tests.
+- **The hook score in `yt-script` is valid for English only.**
+- **`shorts` depends on Remotion,** which is free for individuals and organisations of up to three people. Larger companies need a licence.
+- **HyperFrames sends usage data by default outside Europe.** To disable it: `npx hyperframes telemetry disable`.
+
+## Documentation
+
+- [Creator guide](docs/en/creator-guide.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+## Connecting XONE (optional)
+
+[XONE](https://xone.vn) is a Vietnamese music platform with image and video generation tools and a music catalogue, available to AI assistants through MCP. Connection steps, account requirements and costs: [xone.vn/huong-dan/api](https://xone.vn/huong-dan/api) (Vietnamese). Generation through XONE consumes credits. These skills do not call XONE unless you have connected it.
+
+## Licence
+
+Work by XONE is released under the [MIT licence](LICENSE), excluding the XONE name and logo. Each third-party skill retains its own licence. XONE is not affiliated with those authors.
