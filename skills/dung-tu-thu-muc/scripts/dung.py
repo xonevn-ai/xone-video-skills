@@ -593,7 +593,7 @@ def main():
     for ten, ham in {"quet": quet, "chep": chep, "goi-y": goi_y, "kiem": kiem, "phu-de": phu_de, "render": render, "capcut": capcut, "soat": soat}.items():
         x = s.add_parser(ten); x.add_argument("thu_muc", type=pathlib.Path); x.set_defaults(ham=ham)
         if ten == "chep":
-            x.add_argument("--lang", default="vi"); x.add_argument("--model", default="small", help="small nhanh, large-v3 đúng hơn")
+            x.add_argument("--lang", default="vi"); x.add_argument("--model", default="large-v3-turbo", help="máy yếu: small, nhưng sai nhiều từ tiếng Việt")
             x.add_argument("--tu-rieng", help="tên riêng, thương hiệu để chép đúng"); x.add_argument("--clip", nargs="*", help="chỉ chép các clip này; bắt buộc với tệp lời đọc, vd: --clip a02")
         if ten == "goi-y":
             x.add_argument("--khung", choices=KHUNG)

@@ -34,15 +34,17 @@ Dùng trên claude.ai: nén một thư mục trong `skills/` thành ZIP rồi t�
 
 ## Cần biết trước
 
-- **Đã chạy thử:** `dung-tu-thu-muc` trên cảnh thử có lời tiếng Việt, clip ngang và dọc, ảnh, nhạc, lời đọc. **Chưa chạy thử** các skill của bên thứ ba: chúng được chọn sau khi đọc mã, giấy phép và bài thử nghiệm của bên khác.
+- **Đã chạy thử:** `dung-tu-thu-muc` trên cảnh thử có lời tiếng Việt, clip ngang và dọc, ảnh, nhạc, lời đọc. Trong skill bên thứ ba, mới chạy thử `ffmpeg-skill`; phần còn lại được chọn sau khi đọc mã, giấy phép và bài thử nghiệm của bên khác.
 - **`yt-script` chấm điểm câu mở đầu chỉ đúng với tiếng Anh.** Đừng dùng điểm đó cho tiếng Việt.
 - **`shorts` dùng Remotion:** miễn phí cho cá nhân và nhóm tối đa 3 người, công ty lớn hơn phải mua giấy phép.
 - **HyperFrames gửi số liệu sử dụng** theo mặc định ngoài châu Âu. Tắt: `npx hyperframes telemetry disable`.
 
 ## Tài liệu
 
+- **[Từ thư mục video quay sẵn đến video hoàn chỉnh](docs/vi/dung-video-tu-thu-muc.md)** · [English](docs/en/folder-to-video.md)
 - [Hướng dẫn cho YouTuber và nhà sáng tạo](docs/vi/huong-dan-creator.md) · [English](docs/en/creator-guide.md)
 - [Chọn giọng đọc: Vbee, ElevenLabs hay giọng thật](docs/vi/giong-doc.md) · [English](docs/en/voiceover.md)
+- [Nguồn tham khảo và những gì đã kiểm](docs/nguon-tham-khao.md)
 - [Ghi công và giấy phép](THIRD_PARTY_NOTICES.md)
 
 ## Kết nối XONE (tuỳ chọn)

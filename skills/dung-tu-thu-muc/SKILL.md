@@ -12,7 +12,7 @@ Reply in Vietnamese unless asked otherwise. You are the editor: you look at the 
 ## 1. Look
 
 1. `$D quet FOLDER`. Then **open every image in `dung/bang-anh`** and note, per clip: what happens, the best moment with its time, faults (shake, blur, thumb over lens, closed eyes). Times are printed on the frames; without them use `moc_giay` in `dung/quet.json`.
-2. If anyone speaks: `$D chep FOLDER --tu-rieng "names, brands"`. Use `--model large-v3` for the final version; `small` mishears Vietnamese words. A voice-over file is transcribed only when named: `--clip a02`.
+2. If anyone speaks: `$D chep FOLDER --tu-rieng "names, brands"`. The default `large-v3-turbo` downloads about 1.6 GB once. `--model small` is lighter but mishears many Vietnamese words. A voice-over file is transcribed only when named: `--clip a02`.
 3. Tell the user in a few lines what the footage contains and what is missing. Ask at most three things you cannot see: purpose and viewer, length, ratio.
 
 ## 2. Propose

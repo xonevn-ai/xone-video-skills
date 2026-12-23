@@ -18,15 +18,17 @@ The installer never overwrites an existing skill and downloads nothing. On claud
 
 ## Important notes
 
-- **`dung-tu-thu-muc` was tested** on sample footage with Vietnamese speech, mixed orientations, photos, music and voice-over: it turns a folder of raw clips into an MP4 or a CapCut package. **Third-party skills have not been executed.** Their selection rests on source review, licences and third-party tests.
+- **`dung-tu-thu-muc` was tested** on sample footage with Vietnamese speech, mixed orientations, photos, music and voice-over: it turns a folder of raw clips into an MP4 or a CapCut package. Among third-party skills only `ffmpeg-skill` has been executed. Their selection rests on source review, licences and third-party tests.
 - **The hook score in `yt-script` is valid for English only.**
 - **`shorts` depends on Remotion,** which is free for individuals and organisations of up to three people. Larger companies need a licence.
 - **HyperFrames sends usage data by default outside Europe.** To disable it: `npx hyperframes telemetry disable`.
 
 ## Documentation
 
+- **[From a folder of raw clips to a finished video](docs/en/folder-to-video.md)**
 - [Creator guide](docs/en/creator-guide.md)
 - [Choosing an AI voice](docs/en/voiceover.md)
+- [References and test record](docs/nguon-tham-khao.md) (Vietnamese)
 - [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Connecting XONE (optional)
